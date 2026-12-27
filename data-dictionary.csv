@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+case_id,CASE-0001,Synthetic identifier; preserve as text
+voltage_v,4,Voltage v; fictional practice value
+resistance_ohm,476,Resistance ohm; fictional practice value
+tolerance_pct,2,Tolerance pct; fictional practice value
+load_ohm,783,Load ohm; fictional practice value

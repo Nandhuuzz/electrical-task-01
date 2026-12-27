@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accepted; I = 3.18 mA,Accepted; I = 3.18 mA,PASS,evidence/test-log.txt (T01)
+T02,Missing or empty input,Rejected: R1 voltage_v missing,Rejected: R1 voltage_v missing,PASS,evidence/test-log.txt (T02)
+T03,Constraint violation,Rejected: R3 voltage_v=15 out of range,Rejected: R3 voltage_v=15 out of range,PASS,evidence/test-log.txt (T03)

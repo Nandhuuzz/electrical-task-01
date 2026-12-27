@@ -1,0 +1,24 @@
+Run: 2026-12-27T19:53:12+05:30
+Python 3.13.18
+Practice records: 24, passed: 24, failed: 0
+
+T01 Normal input
+  source:   practice data, CASE-0001
+  input:    {'case_id': 'CASE-0001', 'voltage_v': '4', 'resistance_ohm': '476', 'tolerance_pct': '2', 'load_ohm': '783'}
+  expected: Accepted; I = 3.18 mA
+  observed: Accepted; I = 3.18 mA
+  result:   PASS
+
+T02 Missing or empty input
+  source:   synthetic, modified from CASE-0001
+  input:    {'case_id': 'CASE-0001', 'voltage_v': '', 'resistance_ohm': '476', 'tolerance_pct': '2', 'load_ohm': '783'}
+  expected: Rejected: R1 voltage_v missing
+  observed: Rejected: R1 voltage_v missing
+  result:   PASS
+
+T03 Constraint violation
+  source:   synthetic, modified from CASE-0001
+  input:    {'case_id': 'CASE-0001', 'voltage_v': '15', 'resistance_ohm': '476', 'tolerance_pct': '2', 'load_ohm': '783'}
+  expected: Rejected: R3 voltage_v=15 out of range
+  observed: Rejected: R3 voltage_v=15 out of range
+  result:   PASS
